@@ -1,0 +1,59 @@
+/* Todos los elementos de la pagina */
+*{
+  font-size: 16px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+
+h1{
+  font-family: "Bitcount Prop Single Ink", system-ui;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+  font-variation-settings:
+    "slnt" 0,
+    "CRSV" 0.5,
+    "ELSH" 0,
+    "ELXP" 0,
+    "SZP1" 0,
+    "SZP2" 0,
+    "XPN1" 0,
+    "XPN2" 0,
+    "YPN1" 0,
+    "YPN2" 0;
+}
+
+/* Todos los parrafos de la pagina */
+p{
+   color: blue;
+ }
+
+/* Todos los párrafos contenidos en "primero" */
+#primero p{
+  color: red;
+}
+
+/* Todos los enlaces la pagina */
+a{
+  color: rgb(15, 248, 58);
+}
+
+a:hover{
+  color:rgb(0, 255, 247);
+}
+
+
+/* Los elementos "em" contenidos en "primero" */
+#primero em{
+  background-color: #d8ffcc;
+}
+
+/* Todos los elementos "em" de clase "especial" en toda la pagina */
+em.especial{
+  background-color: #99faff;
+}
+
+/* Elementos "span" contenidos en la clase normal */
+.normal{
+  font-weight: bold;
+}
